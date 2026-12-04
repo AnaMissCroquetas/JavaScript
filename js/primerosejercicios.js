@@ -90,7 +90,7 @@ console.log(notamedia);
 
 console.log("=======================================") */ 
 
-let producto=prompt("Introduce el tipo de producto");
+/* let producto=prompt("Introduce el tipo de producto");
 let precio=Number(prompt("Introduce precio por unidad"));
 let cantidad=Number(prompt ("Introduce cantidad"));
 
@@ -112,7 +112,98 @@ console.log("=======================================")
 
 console.log("Gracias por tu compra"); 
 
-console.log("=======================================")
+console.log("=======================================") */
+
+/* let tiempo=Number(prompt("Introduce una cantidad de horas"));
+
+let cantidad=(tiempo * 60);
+let cantidad2=(tiempo * 600);
+
+console.log("=======================================");
+
+console.log("Tiempo introducido en horas: " + tiempo);
+console.log("Equivalencia en minutos: " +cantidad);
+console.log("Equivalencia en segundos: " +cantidad2);
+
+console.log("======================================="); */
+
+/* let radio=Number(prompt("Introduce el radio en centímetros de un círculo"));
+
+const NUMEROPI=(3.14);
+let area=NUMEROPI * radio;
+let perimetro=2 * NUMEROPI * radio;
+
+console.log("=======================================");
+
+console.log("Radio introducido: " + radio);
+console.log("Área: " + area);
+console.log("Perímetro: " + perimetro);
+
+console.log("======================================="); */
+
+/* let cantidad=Number(prompt("Introduce el número de caramelos disponibles"));
+let personas=Number(prompt("Introduce cuántas personas hay"));
+
+let restante=cantidad % personas;
+
+console.log("=======================================");
+
+console.log("Número de caramelos disponibles: " + cantidad);
+console.log("Numero de personas para repartir: " + personas);
+console.log("Caramelos sobrantes: " + restante);
+
+console.log("======================================="); */
+
+console.log("=======================================");
+
+let caja=200;
+console.log("Dinero en caja: " + caja);
+
+console.log("=======================================");
+
+let venta1=Number(prompt("Introduce el importe de la primera venta"));
+console.log("Importe de la primera venta: " + venta1); 
+console.log("Importe que queda en caja: " + (caja +=venta1));
+
+console.log("=======================================");
+
+let venta2=Number(prompt("Introduce el importe de la segunda venta"));
+console.log("Importe de la segunda venta: " + venta2);
+console.log("Importe que queda en caja: " + (caja +=venta2));
+
+console.log("=======================================");
+
+let venta3=Number(prompt("Introduce el importe de la tercera venta"));
+console.log("Importe de la segunda venta: " + venta3);
+console.log("Importe que queda en caja: " + (caja +=venta3));
+
+console.log("=======================================");
+
+let devolucion=Number(prompt("Introduce el importe de una devolución"));
+console.log("Importe de la devolución: " + devolucion);
+console.log("Importe que queda en caja: " + (caja -=devolucion)); 
+
+console.log("=======================================");
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 

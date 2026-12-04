@@ -67,6 +67,7 @@ console.log(nombre)
 /*prompt("Introduce tu nombre"); no se guarda la variable*/
 
 let localidad=prompt("¿Dónde vives?", "Córdoba");
+
 console.log(localidad);
 
 let edad=Number(prompt("Introduce tu edad")); 
