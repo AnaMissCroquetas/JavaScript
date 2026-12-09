@@ -1,5 +1,5 @@
-console.log(Math.PI);
-console.log(Math.sqrt(25));
+/*console.log(Math.PI);
+console.log(Math.sqrt(25)); */ 
 
 /* Elevar potencia    console.log(Math.pow(2,3)); */
 
@@ -127,7 +127,7 @@ console.log("Diferencia de grados: " +Math.abs(temperatura1-temperatura2));
 /* let diferencia=temperatura1-temperatura2; 
 console.log("Diferencia: " +Math.abs(diferencia)); */
 
-console.log("=======================================")
+/* console.log("=======================================")
 
 let numero1=Math.floor(Math.random()*6)+1;
 let numero2=Math.floor(Math.random()*6)+1;
@@ -141,7 +141,94 @@ console.log("Puntuación total: " +(numero1+numero2+numero3));
 console.log("Valor máximo: " + Math.max(numero1,numero2,numero3));
 console.log("Valor mínimo: " + Math.min(numero1,numero2,numero3));
 
-console.log("=======================================")
+console.log("=======================================")*/ 
+
+/* console.log("=======================================")
+
+let entero1=Number(prompt("Introduce un número entero, que sea máximo"));
+let entero2=Number(prompt("Introduce un número entero, que sea mínimo"))
+
+console.log("Número máximo: " + entero1);
+console.log("Número mínimo: " + entero2); 
+
+let entero3=Math.floor(Math.random() * (entero1  - entero2 + 1)) + entero2; 
+
+console.log("Tercer número comprendido entre máximo y mínimo: " + entero3); 
+
+console.log("=======================================") */
+
+/* console.log("=======================================")
+
+let numerototal=Number(prompt("Introduce el número de personas que asistirán a la excursión"));
+
+console.log("Número de personas que asistirán a la excursión: " + numerototal);
+console.log("Número de plazas por cada autobús: " + "50 plazas");
+
+let autobusesnecesarios=Math.ceil(numerototal / 50);
+let plazasdisponibles=(autobusesnecesarios * 50);
+let plazaslibres=(plazasdisponibles - numerototal); 
+
+console.log("Autobuses necesarios: " + autobusesnecesarios);
+console.log("Plazas disponibles en autobús: " + plazaslibres);
+console.log("Plazas libres: " + plazasdisponibles);
+
+console.log("=======================================")*/  
+
+/* console.log("=======================================")
+
+let segundosnonegativos=Number(prompt("Introduce una cantidad de segundos enteros no negativos"));
+
+console.log("Segundos introducidos: " + segundosnonegativos);
+
+let horas=Math.floor(segundosnonegativos / 3600);
+let minutos=Math.floor(segundosnonegativos / 60);
+let minutosrestantes=minutos%60; 
+let segundos=(segundosnonegativos);
+let segundosrestantes=segundos%60; 
+
+/*
+let segundosrestastes=segundos%60; 
+let minutosrestastes=minutos%60; 
+
+*/
+/* 
+console.log("Horas: " + horas);
+console.log("Minutos: " + minutos);
+console.log("Minutos restantes:" + minutosrestantes);
+console.log("Segundos: " + segundosnonegativos);
+console.log("Segundos restantes: " + segundosrestantes);
+
+console.log("=======================================") */
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
