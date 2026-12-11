@@ -148,7 +148,7 @@ console.log(frase.replace(palabracambio, palabracambio2));
 
 console.log("======================================="); */ 
 
-console.log("=======================================");
+/* console.log("=======================================");
 
 let nombre=prompt("Introduce tu nombre").trim().toLowerCase(); 
 let apellido1=prompt("Introduce tu primer apellido").trim().toLowerCase(); 
@@ -161,27 +161,121 @@ console.log("Primer apellido: " + apellido1);
 console.log("Segundo apellido: " + apellido2);
 
 console.log(nombre.charAt(0).toUpperCase() + nombre.substring(1) + " "+ apellido1.charAt(0).toUpperCase() + apellido1.substring(1) + " " +
-apellido2.charAt(0).toUpperCase() + apellido2.substring(1));  
+apellido2.charAt(0).toUpperCase() + apellido2.substring(1));  */ 
+
+/* let numerolargo=prompt("Introduce el número de 16 digitos de tu tarjeta: ");
+let numerosecreto="************"+numerolargo.substring(12); 
+
+/* Otras opciones son numerosecreto="*".repeat(12)+numerolargo.slice(-4) /* 
+/* numerolargo.slice(-4);  
+
+console.log("=======================================");
+
+console.log("Número introducido: " + numerolargo);
+console.log("Número secreto: " + numerosecreto);
+
+console.log("======================================="); */  
+
+/* console.log("=======================================");
+
+let codigoproducto=prompt("Indica el tipo del producto: ").trim(); 
+let categoriaproducto=prompt("Indica la categoría del producto: ").trim();
+
+console.log("=======================================");
+
+console.log("Tipo de producto introducido:" + codigoproducto);
+console.log("Categoría del producto: " + categoriaproducto);
+
+let codigofinal=(codigoproducto.substring(0,3).toUpperCase() + "-" + categoriaproducto.substring(0,3).toUpperCase());
+let aleatorio=Math.floor(Math.random()*10);
+let aleatorio2=Math.floor(Math.random()*10);
+let aleatorio3=Math.floor(Math.random()*10);
+let aleatorio4=Math.floor(Math.random()*10);
+
+console.log("Código: " + codigofinal + "-" + aleatorio + aleatorio2 + aleatorio3 + aleatorio4); 
+
+console.log("======================================="); */
+
+/* console.log("=======================================");
+
+let nombre=prompt("Nombre del destinatario:").trim();
+let tipoflor=prompt("Tipo de flor:").trim(); 
+let precioflor=Number(prompt("Precio de las flores:")); 
+let numeroflores=Number(prompt("¿Cantidad de flores deseada?: ")); 
+const ENVOLTORIO=2.5;
+
+let preciofinal=(precioflor * numeroflores + ENVOLTORIO); 
+
+console.log(`
+
+    ================== PEDIDO FLORES =================
+
+    Para: ${nombre.toUpperCase()}
+    Tipo de flor: ${tipoflor.charAt(0).toUpperCase() + tipoflor.substring(1).toLowerCase()}
+    Número de flores: ${precioflor}
+    Precio por flor: ${numeroflores}€
+    Envoltorio: ${ENVOLTORIO} €
+
+    --------------------------------------------------
+
+    Total del pedido: ${(precioflor*numeroflores+ENVOLTORIO).toFixed(2)}€
+
+-------------------------------------------------------------------------------------
+
+    `) */  
+
+    /* console.log("=======================================");
+
+    let usuario=prompt("Introduce tu nombre de usuario: ").trim();
+    let titulo=prompt("Introduce el título del libro: ").trim();
+    let autor=prompt("Introduce el nombre del autor o autora: ").trim();
+    let paginas=Number(prompt("Número de páginas del libro: "));
+    const SEMANA=7; 
+    
+    let aleatorio=Math.floor(Math.random()*10);
+    let aleatorio2=Math.floor(Math.random()*10);
+    let aleatorio3=Math.floor(Math.random()*10);
+
+    console.log("=======================================");
+
+    console.log("Nombre introducido: " + usuario);
+    console.log("Libro: " + titulo);
+    console.log("Autor: " + autor); 
+    console.log("Número de páginas del libro: " + paginas); 
+
+    console.log("=======================================");
+    
+    console.log("Código de usuario: " + usuario.substring(0,3).toUpperCase() + "-" + titulo.substring(0,3).toUpperCase() + "-" + aleatorio + aleatorio2 + aleatorio3);
+    
+    let codigo=(usuario.substring(0,3).toUpperCase() + "-" + titulo.substring(0,3).toUpperCase() + "-" + aleatorio + aleatorio2 + aleatorio3); 
+    let duracion=Math.ceil(paginas/SEMANA); 
+
+    console.log(`
+        
+        ============== FICHA DE PRÉSTAMO ==================
+
+        Usuario: ${usuario.toLocaleUpperCase()}
+        Título del libro prestado: ${titulo}
+        Autor del libro: ${autor}
+        Número de páginas del libro: ${paginas}
+        Código de préstammo: ${codigo}
+
+        Duración: ${SEMANA}
+        Páginas diarias: ${duracion}
+
+        ============= VIVA LA CULTURA =========================
+
+`) */
+
+let respuesta=confirm("¿Deseas continuar?");
+console.log(respuesta);
+console.log(typeof respuesta); 
 
 
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
+    
+   
+    
 
 
 
