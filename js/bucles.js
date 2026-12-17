@@ -37,7 +37,7 @@ while (numerospares <=50) {
     numerospares +=2; 
 }
 
-console.log("¡Hasta aquí el final!"); */ 
+console.log("¡Hasta aquí el final!"); */
 
 /* let numerotabla=Number(prompt("Introduce un número y te mostraré la tabla de multiplicar"));
 let contador = 0; 
@@ -47,9 +47,9 @@ console.log(`${numerotabla} x ${contador} = ${numerotabla * contador}`);
 contador++; 
 }
 
-console.log("Hasta aquí el final de la tabla"); */ 
+console.log("Hasta aquí el final de la tabla"); */
 
-let numeroentero=Number(prompt("Introduce un número entero positivo: "));
+/* let numeroentero=Number(prompt("Introduce un número entero positivo: "));
 let contador = 1; 
 let suma = 0;  
 
@@ -68,20 +68,195 @@ console.log(`
     Suma total: ${suma}
     `)
 
+    */
+
+/* let edad;
+
+do {
+    edad = Number(prompt("Introduce una edad entre 1 y 120"));
+
+    if (isNaN(edad) || edad < 1 || edad > 120) {
+        alert("La edad introducida no es válida");
+    }
+
+} while (isNaN(edad) || edad < 1 || edad > 120);
+alert(`Tu edad es ${edad}`); */
 
 
+/* let nombre;
+let precio;
+let contador=0;
+let acumulador=0; 
+let añadir; 
+
+do {
+    
+nombre = prompt("Introduce el nombre del producto");
+precio = Number(prompt("Introduce el precio del producto"));
+contador++; 
+acumulador=acumulador+precio; 
+
+continuar=confirm("¿Desea introducir más productos?");
+
+document.getElementById("compra").innerHTML+=`<p>${nombre}: ${precio.toFixed(2)}</p>`
+
+/* if (continuar) {
+alert("Has decidido continuar");
+} else {
+    alert("Has cancelado la operación"); 
+
+ 
+} while (continuar);
+
+document.getElementById("compra").innerHTML+=`<p>=====================================</p>
+<p> Total de productos: ${contador}</p>
+<p> Total precio: ${acumulador}</p>`
 
 
+/* alert(`Productos adquiridos: ${contador}
+    Importe total: ${acumulador} + € `); 
+
+console.log(`
+    
+    =============== IMPORTE DE LA COMPRA ======================
+
+    Productos adquiridos: ${contador}
+    Importe total: ${acumulador}
+    
+    `)
 
 
+    */
+
+/* let numerosecreto=Math.floor(Math.random() * 20) +1; 
+let adivina; 
+let contador=5;
+alert(numerosecreto);  
+let continuar; 
+
+do {
+
+    adivina=Number(prompt("Adivina el número secreto, tienes cinco intentos"));
+    if (adivina!==null) {
+    contador--;
+    console.log(`
+-------------------------------------------    
+    Número secreto: ${numerosecreto}
+    Número introducido: ${adivina}
+-------------------------------------------
+    `)
+    
+    if (numerosecreto<adivina) {
+alert (`El número secreto es mayor que el introducido, te quedan ${contador} intentos`); 
+      } else if (numerosecreto>adivina) {
+      alert (`El número secreto es menor, te quedan ${contador} intentos`);
+    } else {
+      alert("¡Has acertado!")}
+    }
+
+} while (contador>0 && numerosecreto!==adivina); */
 
 
+/* let usuario = prompt("Introduzca su nombre de usuario");
+alert(`Bienvenido, dispones de 500 € de saldo`);
 
+let saldoinicial = 500;
+let opciones;
+let ingreso=0; 
+let retirado=0; 
+let cantidad;
+let totalingreso=0; 
+let totalretirado=0; 
 
+do {
 
+    opciones = Number(prompt(`
 
+==== Bienvenido a ROBABANK ====
 
+    1. Consultar saldo
+    2. Ingresar dinero
+    3. Retirar dinero
+    0. Salir
 
+    Introduzca el código de la operación deseada. 
 
+`))
+
+    switch (opciones) {
+        case 1:
+            alert("Has seleccionado Consultar saldo. Su saldo inicial es: " + saldoinicial);
+            break;
+
+        case 2:
+            alert("Has seleccionado Ingresar dinero");
+            cantidad = Number(prompt("¿Cuándo dinero quieres ingresar?"));
+            if (cantidad > 0) {
+                saldoinicial += cantidad;
+                ingreso++;
+                totalingreso +=cantidad;
+                alert(`Actualmente, tienes: ` + saldoinicial + `€`);
+            } else {
+                alert("Has ingresado una cantidad no válida");
+            }
+            break;
+
+        case 3:
+            alert("Has seleccionado retirar dinero");
+            cantidad = Number(prompt("¿Cuánto dinero quieres retirar?"));
+            if (cantidad > 0 && saldoinicial > cantidad) {
+                saldoinicial -= cantidad;
+                retirado++;
+                totalretirado+=cantidad;  
+                alert(`Actualmente, tienes: ` + saldoinicial + `€`);
+            } else {
+                alert("No tienes dinero suficiente para hacer la operación");
+            }
+            break;
+
+        case 0:
+            alert("¡Hasta pronto!");
+            break;
+        default:
+            alert("Opción incorrecta, reinice el programa");
+    } 
+
+} while (opciones !== 0);
+
+console.log(`
+    
+==== RESUMEN DE OPERACIONES ====
+
+Saldo inicial = ${saldoinicial}
+
+Número de ingresos = ${ingreso}
+
+Total ingresado = ${totalingreso}
+
+Número de retiradas = ${retirado}
+
+Total retirado: ${totalretirado}
+
+Saldo final: ${saldoinicial}
+
+`) */ 
+
+/* for (let i=1; i <=5; i++) {
+    console.log(i); 
+}
+
+*/ 
+
+/* let palabra="JavaScript";
+
+for (let i=0; i <palabra.length; i++) {
+console.log(`Posicion ${i}: ${palabra.charAt(i)}`)
+}
+
+*/ 
+
+for (let i=3; i<=100; i+=3) {
+console.log(i); 
+}
 
 
