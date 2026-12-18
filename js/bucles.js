@@ -239,13 +239,13 @@ Total retirado: ${totalretirado}
 
 Saldo final: ${saldoinicial}
 
-`) */ 
+`) */
 
 /* for (let i=1; i <=5; i++) {
     console.log(i); 
 }
 
-*/ 
+*/
 
 /* let palabra="JavaScript";
 
@@ -253,10 +253,66 @@ for (let i=0; i <palabra.length; i++) {
 console.log(`Posicion ${i}: ${palabra.charAt(i)}`)
 }
 
-*/ 
+*/
 
-for (let i=3; i<=100; i+=3) {
+/* for (let i=3; i<=100; i+=3) {
 console.log(i); 
+} */
+
+/* let numeroentero=Number(prompt("Introduce un número entero positivo"));
+
+for (let i=1; i<=numeroentero; i*=2) {
+console.log(i);
+console.log("Números al cuadrado: " + i); 
+} 
+for (let j=1; j<=numeroentero; j*=3) {
+    console.log(j); 
+    console.log("Números al cubo: " + j); 
 }
+
+console.log("==================================="); 
+console.log("Numero introducido: " + numeroentero); */
+
+/* let numeroentero=Number(prompt("Introduce un número entero positivo")); 
+
+/* for (let i = 1; i <= numeroentero; i++) {
+    console.log("Número: " + i + " | Cuadrado: " + i**2 + " | Cubo: " + i**3);
+}
+
+*/
+
+/* let numeroentero2=parseInt(prompt("Introduce un número entero comprendido entre 0 y 10"));
+let acumulador=1; 
+
+for (let i=1; i <=numeroentero2; i++) {
+acumulador*=i;
+console.log("Número introducido: " + numeroentero2 * acumulador); 
+alert(`El factorial de ${numeroentero2} = ${acumulador}`); 
+}
+
+console.log("====================================");
+console.log("Numero introducido: " + numeroentero2); */
+
+
+let numeroentero2 = parseInt(prompt("Introduce un número entero comprendido entre 0 y 10"));
+let factorial = 1;
+
+if (numero == 0) {
+    console.log(`${numeroentero2}!=1`);
+} 
+
+if (numeroentero2 >= 0 && numeroentero2 < 11) {
+
+for (let i = 1; i <= numeroentero2; i++) {
+    factorial *= i;
+    console.log(`El factorial de ${numeroentero2} = ${factorial}`);
+    alert(`El factorial de ${numeroentero2} = ${factorial}`);
+} 
+} else {
+    console.log("No has introducido un número correcto");
+}
+
+/* console.log("====================================");
+console.log("Numero introducido: " + numeroentero2); */
 
 
